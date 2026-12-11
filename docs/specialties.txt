@@ -1,0 +1,6 @@
+Cardiology: chest pain, breathlessness, palpitations, high blood pressure, heart problems.
+Neurology: headache, seizures, numbness, dizziness, stroke symptoms, memory problems.
+Orthopedics: bone fracture, joint pain, back pain, knee pain, sprain.
+Dermatology: skin rash, itching, acne, hair fall, skin allergy.
+Gastroenterology: stomach pain, acidity, vomiting, loose motions, liver problems.
+Pulmonology: cough, asthma, breathing difficulty, lung infection.

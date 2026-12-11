@@ -1,0 +1,8 @@
+Hospital_Name,Specialties,Emergency_24x7,Ambulance,Ambulance_Number,MRI,CT_Scan,ICU,Dialysis,Cath_Lab,NICU,Blood_Bank,Verified_Source
+Jupiter Hospital (Eastern Express Hwy Thane),Cardiology;Neurology;Neurosurgery;Orthopedics;Nephrology;Urology;Gastroenterology;Oncology;General surgery;Endocrinology,Yes,Yes,02221725555,Yes,,Yes,Yes,Yes,,Yes,third-party listings (myupchar; hexahealth; bajajfinservhealth; practo) and jupiterhospital.com - NOT verified by call
+Bethany Hospital (Thane West),Cardiology;Oncology;Ophthalmology;Psychiatry;Pulmonology;Endocrinology;Urology;General surgery,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,Yes,Yes,third-party listings (myupchar; bajajfinservhealth; hexahealth) - NOT verified by call
+Wockhardt Hospital (Mira Road),,Yes,Yes,,Yes,Yes,Yes,Yes,Yes,,,third-party listing (myupchar) - NOT verified by call
+KIMS Hospitals Thane,,,,,,,Yes,,Yes,,,kimshospitals.com/thane (2 cath labs; 51-bed ICU; emergency dept exists - 24x7 not stated)
+Tieten Medicity Hospital (Ghodbunder Road),,Yes,Yes,,,,Yes,Yes,,,,third-party listing (threebestrated) - NOT verified by call
+Jay Anand Hospital and ICCU (Thane West),Cardiology,,,,,,Yes,,Yes,,,third-party listing (hexahealth) - NOT verified by call
+Horizon Prime Hospital (Thane),,,,,,,Yes,,,Yes,,third-party listing (docindia) - NOT verified by call

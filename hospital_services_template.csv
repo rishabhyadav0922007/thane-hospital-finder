@@ -1,0 +1,2 @@
+Hospital_Name,Specialties,Emergency_24x7,Ambulance,Ambulance_Number,MRI,CT_Scan,ICU,Dialysis,Cath_Lab,NICU,Blood_Bank,Verified_Source
+EXAMPLE Hospital (delete this row),Cardiology;Orthopedics;General medicine,Yes,Yes,0000000000,No,Yes,Yes,No,No,No,Yes,hospital website

@@ -1,0 +1,17 @@
+disease,required_specialty,required_equipment,emergency,notes
+Heart attack,Cardiology,ECG;Cath lab;ICU,Yes,Time critical - golden hour
+Stroke,Neurology,CT scan;MRI;ICU,Yes,Time critical - CT scan needed first
+Fracture or bone injury,Orthopedics,X-ray;Operation theatre,Yes,Road accident cases need trauma care
+Head injury,Neurosurgery,CT scan;ICU;Operation theatre,Yes,Serious head injuries need a neurosurgeon
+Kidney failure,Nephrology,Dialysis;ICU,Yes,Acute cases are an emergency
+Kidney stone,Urology,Ultrasound;CT scan;Operation theatre,No,Severe pain cases may need emergency
+Appendicitis,General surgery,Ultrasound;CT scan;Operation theatre,Yes,Needs surgery
+Pregnancy delivery or complications,Obstetrics and Gynecology,Operation theatre;Blood bank;NICU,Yes,NICU needed if baby is premature
+Newborn or child serious illness,Pediatrics,NICU;PICU,Yes,Child specialist needed
+Breathing difficulty or pneumonia,Pulmonology,Oxygen;Ventilator;ICU;X-ray,Yes,Severe cases need ventilator
+Diabetes complications,Endocrinology,Lab tests;ICU,Yes,Emergency only in severe cases
+Cancer,Oncology,CT scan;MRI;PET scan;Chemotherapy unit,No,Planned treatment - not an emergency
+Eye problem,Ophthalmology,Eye operation theatre,No,Sudden vision loss or injury is urgent
+Burns,Plastic surgery,Burns unit;ICU,Yes,Needs a burns unit
+Dengue or malaria or fever,General medicine,Lab tests;Blood bank,No,Platelet count tests needed
+Snake bite,Emergency medicine,ICU;Anti-venom,Yes,Time critical
